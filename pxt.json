@@ -1,0 +1,10 @@
+{
+    "name": "vcnl4040",
+    "version": "0.0.1",
+    "description": "VCNL4040 proximity sensor driver for MakeCode",
+    "dependencies": {},
+    "files": [
+        "vcnl4040.ts"
+    ],
+    "public": true
+}
